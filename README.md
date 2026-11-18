@@ -31,6 +31,8 @@
 - [10주차 예제 데이터 · delivery.csv](Week10/practice/delivery.csv)
 - [11주차 · 펭귄 측정 표의 머신러닝 결과 그림 2장](Week11/practice/README.md)
 - [11주차 예제 데이터 · penguins.csv](Week11/practice/penguins.csv)
+- [12주차 · 팁 예측 결과를 네 그림으로 설명하기](Week12/practice/README.md) · 2026년 11월 18일(수) 16:40 KST 제출 마감 및 push 권한 회수
+- [12주차 예제 데이터 · tips.csv](Week12/practice/tips.csv)
 
 **5주차 실습: 2026년 9월 30일(수) 16:30부터 push 권한이 차단됩니다(한국시간).** 16:30 전에 제출을 완료하세요. 일괄 권한 회수 작업은 16:31에 실행합니다.
 
