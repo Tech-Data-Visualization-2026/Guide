@@ -6,7 +6,7 @@
 
 첫 화면에서 주차를 선택한 뒤 `강의 시작`을 누르면 발표 덱이 열립니다. 주차 선택 화면으로 돌아갈 때는 브라우저의 뒤로 가기를 사용합니다.
 
-현재 공개 범위는 1–7주차와 9–13주차입니다.
+현재 공개 범위는 1–7주차와 9–14주차입니다.
 
 - [6주차 HTML · Matplotlib 기본 시각화](https://tech-data-visualization-2026.github.io/Guide/Lecture_materials/Week6/)
 - [7주차 HTML · 다변량 시각화와 subplot 구성](https://tech-data-visualization-2026.github.io/Guide/Lecture_materials/Week7/)
@@ -15,6 +15,7 @@
 - [11주차 HTML · 머신러닝 결과 시각화 기초](https://tech-data-visualization-2026.github.io/Guide/Lecture_materials/Week11/)
 - [12주차 HTML · 예측 모델 결과 시각화](https://tech-data-visualization-2026.github.io/Guide/Lecture_materials/Week12/)
 - [13주차 HTML · 차원 축소와 군집 시각화](https://tech-data-visualization-2026.github.io/Guide/Lecture_materials/Week13/)
+- [14주차 HTML · 종합 실습과 시각화 설계 점검](https://tech-data-visualization-2026.github.io/Guide/Lecture_materials/Week14/)
 
 - [5주차 HTML · 데이터 요약과 시계열 처리](https://tech-data-visualization-2026.github.io/Guide/Lecture_materials/Week5/)
 
