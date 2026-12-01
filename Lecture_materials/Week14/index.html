@@ -100,6 +100,7 @@ ax.set(xlim=(0, 10), ylim=(0, 10), xlabel='actual tip (dollars)',
 fig_resid, ax = plt.subplots(figsize=(8, 6))
 ax.scatter(pred, resid, alpha=0.6)
 ax.axhline(0, color='black')
+ax.axvline(3, color='gray', linestyle='--')
 ax.set(xlabel='predicted tip (dollars)', ylabel='residual (dollars)')
 low = pred &lt; 3
 print(low.sum(), round(resid[low].std(), 2), round(resid[~low].std(), 2))</code></pre><pre class="out">41 0.69 1.32</pre></div><div><figure><img alt="가로 predicted tip, 세로 residual 산점도와 0의 검은 가로선. 대부분 −2~2 사이, 0보다 위로 크게 떨어진 점 몇 개가 3달러 근처까지 올라감." src="assets/resid.png"/></figure></div></div><table class="full"><tbody><tr><th class="k"><code>~low</code></th><td>True·False를 뒤집음 → 예측 3달러 이상 묶음</td></tr><tr><th class="k"><code>low = pred &lt; 3</code></th><td>예측값으로 나눈 두 묶음(실제값으로 고르면 큰 값만 골라 잔차가 양수로 쏠림)</td></tr><tr><th class="k">출력 <code>41 0.69 1.32</code></th><td>예측 3달러 미만 41건 · 이상 20건의 잔차 표준편차(12주차) → 약 2배</td></tr></tbody></table></div></div><div class="foot">← → 이동 · Home 처음 · End 끝 · Esc 목록</div></section>
