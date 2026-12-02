@@ -37,6 +37,7 @@
 - [12주차 예제 데이터 · tips.csv](Week12/practice/tips.csv)
 - [13주차 · 숫자 이미지 다섯 종류의 차원 축소·군집 탐색 그림 3장](Week13/practice/README.md) · 2026년 11월 25일(수) 16:50 KST 제출 마감 및 push 권한 회수
 - [13주차 예제 데이터 · digits_part.csv](Week13/practice/digits_part.csv)
+- [14주차 · 팁 표 데이터 질문 다섯 개의 그림 PNG 6개와 재실행 검산](Week14/practice/README.md) · 2026년 12월 2일(수) 16:50 KST 제출 마감 및 push 권한 회수
 
 **5주차 실습: 2026년 9월 30일(수) 16:30부터 push 권한이 차단됩니다(한국시간).** 16:30 전에 제출을 완료하세요. 일괄 권한 회수 작업은 16:31에 실행합니다.
 
